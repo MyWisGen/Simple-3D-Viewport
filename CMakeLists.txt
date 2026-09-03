@@ -4,7 +4,8 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(SOURCE 
 	src/Main.cpp
-	external/glad/src/glad.c
+	src/Application.cpp
+	external/src/glad.c
 	)
 set(PROJECT_NAME "Simple3DViewPort")
 	
@@ -39,7 +40,7 @@ add_executable(${PROJECT_NAME}
 # CMAKE_CURRENT_SOURCE_DIR - встроенная переменная cmake хранит путь к текущему запущенному CMakeLists
 target_include_directories(${PROJECT_NAME} PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/include 
-	${CMAKE_CURRENT_SOURCE_DIR}/external/glad/include
+	${CMAKE_CURRENT_SOURCE_DIR}/external/include
 )
 
 target_link_libraries(${PROJECT_NAME} PRIVATE
